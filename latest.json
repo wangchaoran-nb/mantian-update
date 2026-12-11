@@ -3,8 +3,8 @@
   "name": "漫天-ai漫剧助手 v3.48",
   "file": "packages/mantian-3.48.0.zzview",
   "size": 337375,
-  "sha256": "99d790b7d6ed138802234a6fcdc4de31fe753a75888ce0aff64ebdec5c81ade3",
-  "signature": "b18b46cc0c86eff60911efd08fbbb7a27cc90d02d8837f87c1233627e5fb64f8605c74244964c02ac88fed1a84bacdb29d33e7cc15aed8b1ed0830a4d8df2301",
-  "notes": "修复：查更新和发布更新时报 No module named 'ed25519'\n查更新、下载更新快了很多（之前每次联网要等十几秒）",
-  "published_at": 1796980156
+  "sha256": "3639aab766ebbd4898e361843abd9539c0e4898fa957e1b9bee0798a0292acd8",
+  "signature": "82993b53ee49af6cda25f50f31bba4340e651ec01af14a3a6b629e6c0f2b096083e10691d261d8900ab6f13476eacd1904e4f6e6b2cee8d95e8554819af73800",
+  "notes": "",
+  "published_at": 1796980972
 }
