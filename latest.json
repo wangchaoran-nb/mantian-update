@@ -1,10 +1,10 @@
 {
-  "version": "3.47.0",
-  "name": "漫天-ai漫剧助手 v3.47",
-  "file": "packages/mantian-3.47.0.zzview",
-  "size": 337213,
-  "sha256": "73ab951d12d5d430e7c1c74445039e24a48e41758b80b7ef1b24be4c2ace3cda",
-  "signature": "7cb37b9ce5e9756c479e4b32771fc17723722a0d526ab016078092ea63f81d160ef2705564e83614be446cfeea24f056987be47915ef168e51b009e0cc506e07",
+  "version": "3.48.0",
+  "name": "漫天-ai漫剧助手 v3.48",
+  "file": "packages/mantian-3.48.0.zzview",
+  "size": 337375,
+  "sha256": "99d790b7d6ed138802234a6fcdc4de31fe753a75888ce0aff64ebdec5c81ade3",
+  "signature": "b18b46cc0c86eff60911efd08fbbb7a27cc90d02d8837f87c1233627e5fb64f8605c74244964c02ac88fed1a84bacdb29d33e7cc15aed8b1ed0830a4d8df2301",
   "notes": "修复：查更新和发布更新时报 No module named 'ed25519'\n查更新、下载更新快了很多（之前每次联网要等十几秒）",
-  "published_at": 1796979999
+  "published_at": 1796980156
 }
