@@ -1,0 +1,10 @@
+{
+  "version": "3.46.0",
+  "name": "漫天-ai漫剧助手 v3.46",
+  "file": "packages/mantian-3.46.0.zzview",
+  "size": 336132,
+  "sha256": "20855a78342dd0e324f7874bb7c4b0cb1f4ca4d0fea72cc65dd79adb83740d1c",
+  "signature": "6891ea9d25a557de1e4ca0111b0398202f02bbfc939af0410fd3ff311b18acc964a3d589ea834016b493ef5277808f589a8dc45cdd7ac029b82b55190f6d0e09",
+  "notes": "首个支持自动更新的版本",
+  "published_at": 1796978119
+}
