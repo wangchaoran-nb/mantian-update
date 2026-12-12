@@ -1,10 +1,10 @@
 {
-  "version": "3.50.0",
-  "name": "漫天-ai漫剧助手 v3.50",
-  "file": "packages/mantian-3.50.0.zzview",
-  "size": 359672,
-  "sha256": "8197b4c189282b2bd29bd0ce68ba970771c042708193994c8bceaf64ff45ab34",
-  "signature": "a7cd1a908ad37682eda0d93ae317cd7ad11a4c959d80876e43201643903634a26cc1f5e500413608a6d383ca6e92deb22be7bf2817feb413b9ae6de5ebea8d03",
+  "version": "3.52.0",
+  "name": "漫天-ai漫剧助手 v3.52",
+  "file": "packages/mantian-3.52.0.zzview",
+  "size": 363200,
+  "sha256": "2c96112dab16f361462b6eaf90048c5df47af77ef3b7473f8741052063ff68ca",
+  "signature": "447a9d2866f86e49af3fe773188f226d5b7432b2cb648cff3c5222d2810df38f91959861b264992fdd5c9e442b1550ed6deb9fcbd5f2ca0ceb35dcaa923ac106",
   "notes": "",
-  "published_at": 1797046223
+  "published_at": 1797047677
 }
